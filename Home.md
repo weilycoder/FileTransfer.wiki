@@ -1,1 +1,3 @@
 Welcome to the FileTransfer wiki!
+
+本工具被设计用于局域网内的文件传输，为不会 FTP 和 SSH 的同学提供一个简单的传输平台。
