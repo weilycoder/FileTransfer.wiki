@@ -1,6 +1,6 @@
 # 下载程序
 
-暂时只提供两种下载途径，这两种途径均需要你首先下载 [Python](https://www.python.org/)。
+提供三种下载途径，其中前两种途径需要你首先下载 [Python](https://www.python.org/)。
 
 ## pip 下载
 
@@ -19,3 +19,9 @@ pip install -i https://test.pypi.org/simple/ weily-FileTransfer
 访问 [Release 界面](https://github.com/weilycoder/FileTransfer/releases) 下载最新版。
 
 若你使用这种方法下载，其他页面中的 `<filename>` 就是你下载的文件路径，请注意加上 `.pyz` 后缀名。
+
+## Release 界面下载 .exe 文件
+
+访问 [Release 界面](https://github.com/weilycoder/FileTransfer/releases) 下载最新版。
+
+若你使用这种方法下载，其他页面中的 `<filename>` 就是你下载的文件路径。
